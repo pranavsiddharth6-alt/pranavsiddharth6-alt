@@ -39,7 +39,7 @@
 - 🔍 Semantic search using vector embeddings
 - 🤖 Context-aware answers with source citations
 - 🛠️ **Stack:** React · FastAPI · Python · Hugging Face · ChromaDB
-- 🔗 [Live Demo](https://pdf-chat-bot-tawny.vercel.app/)
+- 🔗 [Live Demo](https://pdf-chat-bot-six.vercel.app/)
 ## 📊 GitHub Contributions
 
 <p align="center">
